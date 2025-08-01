@@ -1,0 +1,9 @@
+LangChain is a framework for developing applications powered by language models. It is designed to be modular, flexible, and easy to integrate with existing workflows.
+
+Retrieval-Augmented Generation (RAG) is a method that combines information retrieval with language model generation. It helps language models produce accurate responses by referencing external documents.
+
+FAISS is a library for efficient similarity search and clustering of dense vectors. It is widely used for building vector databases in NLP pipelines.
+
+CrossEncoder models from Sentence Transformers are used to rerank retrieved passages by scoring the relevance of query-passage pairs.
+
+HuggingFaceEmbeddings is a LangChain wrapper that allows integration with HuggingFace embedding models, such as BERT or all-MiniLM.

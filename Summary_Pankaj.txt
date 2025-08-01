@@ -1,0 +1,30 @@
+🔹 Pankaj Sharma – Data Science & AI Trainer | NLP | GenAI | LangChain | RAG | Statistics | ML
+With over 20 years of experience in teaching and analytics, I specialize in delivering high-impact training in Data Science, Machine Learning, NLP, and Generative AI. I’ve successfully transitioned into the Generative AI space, mastering tools like LangChain, OpenAI APIs, and Retrieval-Augmented Generation (RAG) using hybrid search and reranking techniques.
+
+✅ Key Strengths:
+🎓 Experienced Educator: Teaching working professionals in Statistics, EDA, Machine Learning (Supervised & Unsupervised), and Deep Learning.
+
+🤖 Generative AI: Strong in LangChain, LLM-based apps, function calling, agents, tool integration, and deployment of GenAI apps.
+
+📊 NLP Expertise: From traditional NLP preprocessing to cutting-edge Transformer architectures like BERT, GPT, and RNN/LSTM workflows.
+
+⚙️ End-to-End Project Guidance: Skilled in mentoring on real-world applications including RAG pipelines, document Q&A systems, and LLM fine-tuning basics.
+
+🛠️ Hands-on with Tools:
+
+Python, LangChain, OpenAI, Hugging Face
+
+PyCharm, VS Code, Jupyter
+
+Power BI, SQL (incl. bulk insert, flat file import)
+
+GitHub for version control and project hosting
+
+📍 Current Focus (as of July 2025):
+Deep-diving into LangChain Expression Language (LCEL)
+
+Preparing for deployment of GenAI apps
+
+Actively interview-ready for AI/ML/GenAI roles
+
+Target: Secure a strong AI job by September 2025
